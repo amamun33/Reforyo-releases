@@ -1,5 +1,7 @@
-# RefScholar
+# Reforyo
 
-Installers for RefScholar: see **Releases** (on the right). Windows: RefScholar-Setup-<version>.exe. Mac: RefScholar-<version>-mac.dmg.
+Installers for Reforyo: see **Releases** (on the right). Windows: Reforyo-Setup-<version>.exe. Mac: Reforyo-<version>-mac.dmg.
 
-RefScholar is private software (c) A. Mamun, for invited colleagues. Please do not pass it on.
+Reforyo is private software (c) A. Mamun, for invited colleagues. Please do not pass it on.
+
+(The "Source code" files GitHub adds to every release hold only this page, not Reforyo's code.)
